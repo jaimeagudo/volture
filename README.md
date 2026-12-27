@@ -2,7 +2,7 @@
 
 <img src="./assets/volture-logo.svg" width="300" alt="logo">
 
-# **Carga tu Tesla en casa aprovechando cada amperio disponible, sin superar nunca el límite de potencia contratada de tu vivienda.**
+# **Carga tu Tesla en casa aprovechando cada amperio disponible, sin superar nunca el límite de potencia contratada de tu vivienda gracias a la gestión dinámica de potencia.**
 
 
 * No requiere conexión a internet.

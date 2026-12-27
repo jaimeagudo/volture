@@ -2,7 +2,7 @@
 
 <img src="./assets/volture-logo.svg" width="300" alt="logo">
 
-# **Gestión dinámica de potencia para cualquier cargador de coche. Aprovechando cada amperio disponible en casa, sin superar nunca el límite de potencia contratada de tu vivienda. Solo para vehículos Tesla.**
+# **Gestión dinámica de potencia para cualquier cargador de coche. Aprovecha cada amperio disponible en casa, sin superar nunca el límite de potencia contratada de tu vivienda. Solo para vehículos Tesla.**
 
 
 * No requiere conexión a internet.
